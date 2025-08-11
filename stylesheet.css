@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+header {
+  background-image: url("scenery.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px;
+  text-align: center;
+  font-size: large;
+  color: wheat;
+}
+
+nav {
+
+  float:left ;
+  width: 20%;
+  height: 700px;
+  background-color: rgb(28, 102, 211);
+  position: relative;
+  z-index: 2;
+}
+nav li {
+  list-style-type: none;
+}
+button {
+  background-color: rgb(163, 27, 209);
+  height: 40px;
+  width: 80px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  color: aliceblue;
+  margin-top: 20px;
+  font-size: large;
+}
+button:hover {
+  background-color: cadetblue;
+  color: aliceblue;
+}
+article {
+  float: left;
+  padding: 30px;
+  
+  width: 80%;
+  color: black;
+  background-color: aliceblue;
+  height: 700px;
+  position: relative;
+  z-index: 1;
+  overflow: auto;
+}
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  
+  background-color: rgb(117, 15, 234);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.a {
+  background-image: url("rat.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.d{
+  margin: 10px;
+}
+ 
